@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://bgh1m5tkxpokq"]
+
+[ext_resource type="Texture2D" uid="uid://b05d7jqabl1nb" path="res://images/socca.png" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://b7w6awaallrj2" path="res://images/cat-png-17.png" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://c744boxpnn31q" path="res://soccer.tscn" id="3_1bvp3"]
+
+[node name="Main" type="Node2D" unique_id=456725197]
+position = Vector2(0, -1)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1456548105]
+custom_minimum_size = Vector2(1024, 600)
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0, 0.837571, 0.20488161, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="ColorRect" unique_id=1164091614]
+position = Vector2(556, 440)
+scale = Vector2(0.122857146, 0.10857146)
+texture = ExtResource("1_ig7tw")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1590892490]
+position = Vector2(505, 184)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_h2yge")
+
+[node name="Soccer" parent="." unique_id=884102504 instance=ExtResource("3_1bvp3")]
+position = Vector2(326, 340.00003)
+rotation = 0.08028515
+scale = Vector2(0.157, 0.129)
+
+[node name="Soccer" parent="Soccer" unique_id=987968840 instance=ExtResource("3_1bvp3")]
+position = Vector2(-811.3471, 196.10345)
+
+[node name="Soccer" parent="Soccer/Soccer" unique_id=1893733341 instance=ExtResource("3_1bvp3")]
+position = Vector2(2372.8145, -644.5308)
+
+[node name="Soccer2" parent="Soccer" unique_id=1127265785 instance=ExtResource("3_1bvp3")]
+position = Vector2(1796.6677, 306.2402)
+
+[node name="Soccer3" parent="Soccer" unique_id=572101839 instance=ExtResource("3_1bvp3")]
+position = Vector2(-1578.2518, 387.85504)
